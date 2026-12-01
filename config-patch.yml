@@ -1,0 +1,59 @@
+# BEAUTIFUL JEKYLL CONFIGURATION PATCH
+# Edit the matching existing settings in _config.yml.
+# Do not replace the entire file: retain its theme, plugins, defaults and other settings.
+
+# Replace the current site title and author:
+title: Ayanda Mtati
+author: Ayanda Mtati
+
+# Replace navbar-links with:
+navbar-links:
+  About: "/#about"
+  Projects: "/#projects"
+  Research: "/#research"
+  Connect: "/#connect"
+
+# Remove the avatar setting if you do not intend to add a portrait.
+# avatar: "/assets/img/avatar-icon.png"
+# round-avatar: true
+
+# Replace social-network-links with only the account you have confirmed:
+social-network-links:
+  github: ayandamtati
+  # Add LinkedIn only after confirming your personal profile handle:
+  # linkedin: your-linkedin-handle
+
+# Remove the sample RSS description and turn off the search/edit controls:
+# rss-description: ...
+post_search: false
+edit_page_button: false
+
+# Replace the old URL display value and add/confirm site metadata:
+url: "https://ayandamtati.github.io"
+baseurl: ""
+url-pretty: "ayandamtati.github.io"
+description: "People, organisation, operations and evidence."
+keywords: "People and Operations Analyst, Industrial Psychology, organisational effectiveness, operational improvement, research"
+
+# Replace the existing colour values:
+page-col: "#F5F3EE"
+text-col: "#1E2B36"
+link-col: "#276B70"
+hover-col: "#79B8B0"
+navbar-col: "#0B1D30"
+navbar-text-col: "#F5F3EE"
+navbar-border-col: "#0B1D30"
+footer-col: "#0B1D30"
+footer-text-col: "#D6DEDF"
+footer-link-col: "#79B8B0"
+footer-hover-col: "#FFFFFF"
+mobile-theme-col: "#0B1D30"
+
+# Enable the custom stylesheet:
+site-css:
+  - "/assets/css/custom-styles.css"
+
+# Set the correct local timezone:
+timezone: "Africa/Johannesburg"
+
+# Keep the rest of your existing configuration unchanged.
