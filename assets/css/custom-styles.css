@@ -1,0 +1,422 @@
+/*
+ * Ayanda Mtati — editorial portfolio
+ * Loaded through Beautiful Jekyll's site-css setting.
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  --portfolio-navy: #10263d;
+  --portfolio-navy-deep: #0b1d30;
+  --portfolio-ink: #1e2b36;
+  --portfolio-muted: #65717b;
+  --portfolio-paper: #f5f3ee;
+  --portfolio-white: #fffefa;
+  --portfolio-teal: #79b8b0;
+  --portfolio-line: #d9dedb;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background: var(--portfolio-paper);
+  color: var(--portfolio-ink);
+  font-family: 'DM Sans', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 1.04rem;
+  line-height: 1.75;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--portfolio-navy);
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+a {
+  color: #276b70;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a:hover, a:focus {
+  color: var(--portfolio-navy);
+}
+
+/* Navigation */
+.navbar-custom {
+  background: var(--portfolio-navy-deep);
+  border-bottom: 1px solid rgba(255,255,255,.12);
+  box-shadow: none;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .navbar-nav .nav-link {
+  color: #f5f3ee;
+  font-weight: 600;
+  letter-spacing: .045em;
+}
+
+.navbar-custom .navbar-nav .nav-item {
+  font-size: .73rem;
+  letter-spacing: .12em;
+}
+
+.navbar-custom .navbar-brand:hover,
+.navbar-custom .navbar-nav .nav-link:hover,
+.navbar-custom .navbar-nav .nav-link:focus {
+  color: var(--portfolio-teal);
+}
+
+/* The theme's page header becomes the main title panel. */
+.header-section {
+  margin-bottom: 0;
+}
+
+.intro-header {
+  background: var(--portfolio-navy);
+  color: var(--portfolio-white);
+  padding: 5.5rem 0 5rem;
+  margin-bottom: 0;
+}
+
+.page-heading h1 {
+  color: var(--portfolio-white);
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(2.65rem, 6vw, 4.6rem);
+  font-weight: 600;
+  letter-spacing: -.045em;
+  line-height: 1.08;
+  margin: 0 0 1.35rem;
+}
+
+.page-heading hr.small {
+  display: none;
+}
+
+.page-subheading {
+  color: var(--portfolio-teal);
+  display: block;
+  font-family: 'DM Sans', sans-serif;
+  font-size: .88rem;
+  font-weight: 600;
+  letter-spacing: .18em;
+  line-height: 1.8;
+  text-transform: uppercase;
+}
+
+main.container-fluid {
+  padding: 0;
+}
+
+.portfolio-shell {
+  margin: 0 auto;
+  max-width: 1040px;
+  padding: 0 2rem;
+}
+
+.portfolio-intro {
+  border-bottom: 1px solid var(--portfolio-line);
+  padding: 5.2rem 0 4.4rem;
+  max-width: 850px;
+}
+
+.eyebrow {
+  color: #477f7c;
+  font-family: 'DM Sans', sans-serif;
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .17em;
+  line-height: 1.5;
+  margin: 0 0 1.15rem;
+  text-transform: uppercase;
+}
+
+.eyebrow span {
+  color: var(--portfolio-teal);
+  padding: 0 .35rem;
+}
+
+.portfolio-intro h2 {
+  font-size: clamp(2rem, 4.2vw, 3.25rem);
+  line-height: 1.16;
+  margin: 0 0 1.65rem;
+  max-width: 760px;
+}
+
+.portfolio-shell p {
+  color: var(--portfolio-muted);
+  font-size: .99rem;
+  line-height: 1.85;
+  margin: 1rem 0;
+}
+
+.portfolio-shell strong {
+  color: var(--portfolio-navy);
+  font-weight: 700;
+}
+
+.portfolio-intro .intro-lead {
+  color: var(--portfolio-ink);
+  font-size: 1.2rem;
+  line-height: 1.7;
+  max-width: 760px;
+}
+
+.portfolio-section {
+  border-bottom: 1px solid var(--portfolio-line);
+  padding: 4.7rem 0;
+}
+
+.section-heading {
+  margin-bottom: 2.2rem;
+  max-width: 760px;
+}
+
+.section-heading h2 {
+  font-size: clamp(1.8rem, 3.3vw, 2.55rem);
+  line-height: 1.2;
+  margin: 0;
+}
+
+.section-heading .section-intro {
+  margin-top: 1rem;
+  max-width: 720px;
+}
+
+.interest-grid {
+  display: grid;
+  gap: 2.2rem 3rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.interest-item {
+  border-top: 2px solid var(--portfolio-navy);
+  padding-top: 1rem;
+}
+
+.item-index {
+  color: #568c87;
+  display: block;
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .12em;
+  margin-bottom: .8rem;
+}
+
+.interest-item h3,
+.project-card h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.5rem;
+  margin: 0 0 .65rem;
+}
+
+.interest-item p,
+.project-card p {
+  margin: .5rem 0 0;
+}
+
+.projects-section {
+  padding-bottom: 5rem;
+}
+
+.project-list {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.project-card {
+  background: var(--portfolio-white);
+  border: 1px solid var(--portfolio-line);
+  border-top: 3px solid var(--portfolio-navy);
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  padding: 1.65rem 1.7rem 1.5rem;
+  transition: border-color .2s ease, transform .2s ease;
+}
+
+.project-card:hover {
+  border-top-color: #568c87;
+  transform: translateY(-3px);
+}
+
+.project-meta {
+  color: #568c87;
+  display: flex;
+  font-family: 'DM Sans', sans-serif;
+  font-size: .66rem;
+  font-weight: 700;
+  justify-content: space-between;
+  letter-spacing: .12em;
+  margin-bottom: 1.2rem;
+}
+
+.project-card h3 {
+  font-size: 1.65rem;
+  line-height: 1.2;
+}
+
+.project-card .project-subtitle {
+  color: var(--portfolio-navy);
+  font-size: .82rem;
+  font-weight: 700;
+  line-height: 1.55;
+  margin: .25rem 0 .7rem;
+}
+
+.text-link {
+  color: #276b70;
+  display: inline-block;
+  font-size: .82rem;
+  font-weight: 700;
+  letter-spacing: .025em;
+  margin-top: auto;
+  padding-top: 1.35rem;
+  text-decoration: none;
+}
+
+.text-link:hover {
+  color: var(--portfolio-navy);
+  text-decoration: underline;
+}
+
+.perspective-section {
+  max-width: 100%;
+}
+
+.research-statement {
+  border-left: 3px solid #6fa9a1;
+  color: var(--portfolio-navy);
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.45rem, 2.6vw, 2rem);
+  font-style: normal;
+  line-height: 1.45;
+  margin: 2rem 0;
+  max-width: 850px;
+  padding: .2rem 0 .2rem 1.5rem;
+}
+
+.perspective-section > p,
+.foundation-section > p {
+  max-width: 780px;
+}
+
+.contact-section {
+  background: var(--portfolio-navy);
+  color: var(--portfolio-white);
+  margin: 4.5rem 0 0;
+  padding: 3.5rem clamp(1.5rem, 5vw, 4rem);
+}
+
+.contact-section .eyebrow {
+  color: var(--portfolio-teal);
+}
+
+.contact-section h2 {
+  color: var(--portfolio-white);
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  margin: 0 0 1rem;
+}
+
+.contact-section p {
+  color: rgba(255,254,250,.78);
+}
+
+.contact-link {
+  border-bottom: 1px solid var(--portfolio-teal);
+  color: var(--portfolio-teal);
+  display: inline-block;
+  font-size: .9rem;
+  font-weight: 700;
+  margin-top: .5rem;
+  padding-bottom: .25rem;
+  text-decoration: none;
+}
+
+.contact-link:hover {
+  color: var(--portfolio-white);
+}
+
+/* Footer */
+footer {
+  background: var(--portfolio-navy-deep);
+  border-top: 0;
+  color: rgba(255,255,255,.65);
+  margin-top: 0;
+  padding: 2rem 0;
+}
+
+footer p.text-muted,
+footer .copyright,
+footer .theme-by {
+  color: rgba(255,255,255,.65) !important;
+  font-family: 'DM Sans', sans-serif;
+  font-size: .75rem;
+}
+
+footer a,
+footer .footer-links a {
+  color: var(--portfolio-teal);
+}
+
+/* Small screens */
+@media (max-width: 767px) {
+  .intro-header {
+    padding: 4rem 0 3.6rem;
+  }
+
+  .page-heading h1 {
+    font-size: 2.65rem;
+  }
+
+  .page-subheading {
+    font-size: .72rem;
+    letter-spacing: .12em;
+  }
+
+  .portfolio-shell {
+    padding: 0 1.25rem;
+  }
+
+  .portfolio-intro {
+    padding: 3.4rem 0 3rem;
+  }
+
+  .portfolio-section {
+    padding: 3.3rem 0;
+  }
+
+  .interest-grid,
+  .project-list {
+    grid-template-columns: 1fr;
+  }
+
+  .interest-grid {
+    gap: 1.8rem;
+  }
+
+  .project-card {
+    padding: 1.4rem;
+  }
+
+  .contact-section {
+    margin-top: 3rem;
+    padding: 2.7rem 1.4rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .project-card {
+    transition: none;
+  }
+}
