@@ -420,3 +420,67 @@ footer .footer-links a {
     transition: none;
   }
 }
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+   People & Operations Portfolio
+   ========================================= */
+
+@media (max-width: 700px) {
+
+  /* Give the page a consistent mobile gutter */
+  .portfolio-shell {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Stack interest cards vertically */
+  .interest-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  /* Stack project cards vertically */
+  .project-list {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  /* Make each project use the available width */
+  .project-card,
+  .interest-item {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Improve reading comfort */
+  .portfolio-section,
+  .portfolio-intro {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .project-card p,
+  .interest-item p {
+    line-height: 1.75;
+  }
+
+  /* Keep headings readable on smaller screens */
+  .portfolio-intro h2 {
+    font-size: clamp(1.8rem, 7vw, 2.4rem);
+  }
+
+  .section-heading h2 {
+    font-size: clamp(1.5rem, 6vw, 2rem);
+  }
+
+  /* Prevent oversized contact section */
+  .contact-section {
+    margin-left: 1rem;
+    margin-right: 1rem;
+    padding: 2rem 1.5rem;
+  }
+
+}
